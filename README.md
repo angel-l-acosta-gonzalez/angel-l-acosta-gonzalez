@@ -20,9 +20,9 @@ and websites.
 
 ## Background
 
-- Railway Engineer, specialisation in railway telecommunication systems and networks, cum laude
+- Railway Engineer, specialization in railway telecommunication systems and networks, cum laude
   (300 ECTS), Russian University of Transport, Moscow, 2021–2026. Thesis: the primary optical
-  network (DWDM, IP/MPLS-TP) of the Moscow-Kazanskaya – Ryazan railway section, graded excellent.
+  network (DWDM, IP/MPLS-TP) of the Moscow-Kazanskaya – Ryazan railway section, graded Excellent.
 - MSc in Intelligent Systems, Universidad de Salamanca, 2026–2027 (in progress).
 
 ## Languages
