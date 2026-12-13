@@ -8,7 +8,7 @@ and websites.
 
 - **Time-series forecasting and predictive analytics:** classical baselines, neural networks, LSTM.
   Diploma in Predictive Analytics (254 h, Russian University of Transport).
-- **Anomaly detection** in building energy consumption data, under data drift.
+- **Anomaly detection** in time series, such as energy consumption and network monitoring data.
 - **Data analysis and machine learning:** Python, scikit-learn, XGBoost, Weka.
 - **Data visualization:** interactive dashboards with Altair and Vega-Lite.
 - **Network analysis:** citation and co-authorship networks with OpenAlex and NetworkX.
