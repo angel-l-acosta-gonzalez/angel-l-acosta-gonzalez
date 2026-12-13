@@ -33,6 +33,7 @@ Spanish (native) · English (EF SET 73/100, reading and listening) · Russian (C
 
 [Website](https://angel-l-acosta-gonzalez.github.io) ·
 [LinkedIn](https://www.linkedin.com/in/angel-luis-acosta-gonz%C3%A1lez-b173b7201) ·
-[idu092699@usal.es](mailto:idu092699@usal.es)
+[angelluisacosta99+contacto@gmail.com](mailto:angelluisacosta99+contacto@gmail.com) ·
+University: [idu092699@usal.es](mailto:idu092699@usal.es)
 
 Open to research collaborations and freelance projects.
